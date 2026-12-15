@@ -34,7 +34,7 @@ cta: 'okx'
 </ul>
 </div>
 
-> 📱 **准备开始**：账户还没开，先走[OKX 注册](https://www.tapzuhrqpas.com/zh-hans/join?channelId=ACE533225)（邀请码 **ACE533225**）。App 只从官方渠道安装；本文核对时的安卓安装包完整地址是 https://www.tapznqqnsou.com/upgradeapp/android_ACE533225.apk ，装完先更新到最新版再认证。
+> 📱 **准备开始**：账户还没开，先走[OKX 注册](https://www.mitkzrhvxpw.net/zh-hans/join?channelId=ACE533225)（邀请码 **ACE533225**）。App 只从官方渠道安装；本文核对时的安卓安装包完整地址是 https://www.tapznqqnsou.com/upgradeapp/android_ACE533225.apk ，装完先更新到最新版再认证。
 
 ---
 

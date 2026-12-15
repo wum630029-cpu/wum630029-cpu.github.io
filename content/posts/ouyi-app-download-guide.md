@@ -11,7 +11,7 @@ readingTime: 12
 cta: 'okx'
 ---
 
-> ⚠️ **先看这条**：搜「欧易App下载」的人，最常见的两个翻车点，一是从群文件、网盘或「高速下载站」装了改包，二是把中国区 App Store 里搜到的假 App 当成正版。欧易 App 的官方入口只有 **okx.com**：安卓走官网 APK 或 Google Play，苹果认 App Store 开发者 **OKX Inc.**，电脑版在官方下载页选 Windows 或 macOS。还没开户的，可以先走 <a href="https://www.tapzuhrqpas.com/zh-hans/join?channelId=ACE533225" target="_blank" rel="sponsored nofollow noopener">OKX 注册</a>（邀请码 <strong>ACE533225</strong>），装好 App 后再完成 KYC。
+> ⚠️ **先看这条**：搜「欧易App下载」的人，最常见的两个翻车点，一是从群文件、网盘或「高速下载站」装了改包，二是把中国区 App Store 里搜到的假 App 当成正版。欧易 App 的官方入口只有 **okx.com**：安卓走官网 APK 或 Google Play，苹果认 App Store 开发者 **OKX Inc.**，电脑版在官方下载页选 Windows 或 macOS。还没开户的，可以先走 <a href="https://www.mitkzrhvxpw.net/zh-hans/join?channelId=ACE533225" target="_blank" rel="sponsored nofollow noopener">OKX 注册</a>（邀请码 <strong>ACE533225</strong>），装好 App 后再完成 KYC。
 
 本文按「选入口 → 下载 → 装不上排查 → 验真 → 下载后设置」的顺序展开：
 

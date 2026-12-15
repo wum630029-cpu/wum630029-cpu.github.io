@@ -35,7 +35,7 @@ cta: 'okx'
 </ul>
 </div>
 
-> 📱 **准备注册**：走[OKX 注册](https://www.tapzuhrqpas.com/zh-hans/join?channelId=ACE533225)（邀请码 **ACE533225**，页面自动带入），安卓装 App 见第五节。
+> 📱 **准备注册**：走[OKX 注册](https://www.mitkzrhvxpw.net/zh-hans/join?channelId=ACE533225)（邀请码 **ACE533225**，页面自动带入），安卓装 App 见第五节。
 
 ## 一、先说结论：欧意注册难在哪
 
@@ -92,7 +92,7 @@ cta: 'okx'
 
 ## 四、网页端注册：6 步走完
 
-1. 打开[OKX 注册](https://www.tapzuhrqpas.com/zh-hans/join?channelId=ACE533225)进入注册页。页面打不开时刷新一次或重新点击，不要换到搜索来的第三方入口。
+1. 打开[OKX 注册](https://www.mitkzrhvxpw.net/zh-hans/join?channelId=ACE533225)进入注册页。页面打不开时刷新一次或重新点击，不要换到搜索来的第三方入口。
 2. 选择居住国家/地区，勾选《服务条款》《风险与合规披露》《隐私政策声明》。
 3. 输入邮箱。页面上有「邀请码（选填）」时填 **ACE533225**；从本站入口进入会自动带入，提交前仍要核对一眼。
 4. 查收邮箱验证码并输入。
