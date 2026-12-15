@@ -38,7 +38,7 @@
   </section>
 
   {{ if and $hub $hub.cta }}
-    {{ partial "register-cta.html" . }}
+    {{ if eq $hub.cta "okx" }}{{ partial "register-cta-okx.html" . }}{{ else }}{{ partial "register-cta.html" . }}{{ end }}
   {{ end }}
 
   <h2 class="section-title" style="margin-top: 28px;">全部文章（{{ len .Pages }}）</h2>

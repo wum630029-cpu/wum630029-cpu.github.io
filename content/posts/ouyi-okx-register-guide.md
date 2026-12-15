@@ -6,7 +6,7 @@ draft: false
 description: '欧意（OKX、欧易）注册到底要几步？本文按官方流程拆开讲：注册前要准备什么、手机号与邮箱怎么同时绑定、邀请码 ACE533225 在哪一步填、注册后能不能补填、KYC 实名认证与 2FA 安全设置，以及验证码收不到、地区不支持、搜到仿冒域名这些高频问题怎么处理，帮新手避开常见卡点与误区，一次注册成功。'
 slug: 'ouyi-okx-register-guide'
 tags: ['欧意', 'OKX', '欧易', '注册教程', 'KYC', '邀请码', 'ACE533225', '防钓鱼']
-categories: ['币安']
+categories: ['欧易OKX']
 readingTime: 11
 cta: 'okx'
 ---

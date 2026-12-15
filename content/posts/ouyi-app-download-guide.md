@@ -6,7 +6,7 @@ draft: false
 description: '欧易App下载怎么装？2026-11-29核对：安卓走官网APK或Google Play，iOS认开发者OKX Inc.，电脑版在okx.com下载页选Windows或macOS；本文讲清三端官方入口、华为小米OPPO装不上的处理、版本与体积核对、假包识别和下载后KYC设置，照着装不踩坑。'
 slug: 'ouyi-app-download-guide'
 tags: ['欧易', '欧易App下载', 'OKX', '欧意', '下载', '安卓', 'iOS', 'APK', '新手入门']
-categories: ['币安']
+categories: ['欧易OKX']
 readingTime: 12
 cta: 'okx'
 ---

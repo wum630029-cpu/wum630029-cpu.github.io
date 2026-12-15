@@ -6,7 +6,7 @@ draft: false
 description: '欧意下载怎么装？本文讲清OKX欧易App安卓APK、苹果iOS与电脑版官方下载入口，中国区App Store为什么搜不到正版、安装提示风险与解析包错误怎么处理、假包和钓鱼站怎么识别，附2026-11-22核对的安装包体积、iOS版本要求、更新方法与下载后KYC、两步验证设置，安卓苹果电脑三端都能照着装。'
 slug: 'okx-download-install-guide'
 tags: ['OKX', '欧易', '欧意', '下载', '安卓', 'iOS', 'APK', '新手入门']
-categories: ['币安']
+categories: ['欧易OKX']
 readingTime: 11
 cta: 'okx'
 ---

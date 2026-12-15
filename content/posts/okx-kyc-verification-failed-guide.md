@@ -6,7 +6,7 @@ draft: false
 description: '欧意OKX实名认证失败怎么办？本文按官方规则拆解证件照片不合格、人脸识别不通过、姓名信息不一致、证件有效期不足60天、地址证明过期、身份证已被其他账户占用等驳回原因，讲清审核中要不要重复提交、视频认证与审核时长、失败后的重试和官方客服入口，以及未认证时充提币与C2C受限哪些功能，附提交前检查清单和风险提示。'
 slug: 'okx-kyc-verification-failed-guide'
 tags: ['OKX', '欧易', '欧意', 'KYC', '实名认证', '身份认证', '审核失败', '新手入门']
-categories: ['币安']
+categories: ['欧易OKX']
 readingTime: 11
 cta: 'okx'
 ---
