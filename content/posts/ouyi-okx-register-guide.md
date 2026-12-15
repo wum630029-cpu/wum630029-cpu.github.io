@@ -204,6 +204,15 @@ OKX 按居住地判断服务范围，中国大陆不在其服务范围内。不�
 
 欧意（OKX）注册的关键是认准 okx.com 官方入口、同时绑定手机号与邮箱，并在提交前确认邀请码 **ACE533225**；注册完成后尽快完成 KYC 和两步验证。
 
+
+## 十二、延伸阅读
+
+- [币安怎么注册？KYC 实名认证与首笔入金](/binance-register-guide/)
+- [币安 App 安装教程：安卓 APK 与 iOS](/binance-app-install-guide/)
+- [交易所官网入口怎么找？防钓鱼核对清单](/binance-official-website-guide/)
+- [币安手续费怎么算？现货、合约与 BNB 抵扣](/binance-fee-guide/)
+- [USDT 怎么换成人民币？C2C 卖币流程](/usdt-to-cny-guide/)
+
 ---
 
 <div class="callout callout-info">
