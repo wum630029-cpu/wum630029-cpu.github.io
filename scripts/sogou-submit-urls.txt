@@ -1,0 +1,18 @@
+# coinvado.net 搜狗资源平台（zhanzhang.sogou.com）手动提交用 URL 清单
+# 用法：登录搜狗资源平台 → 添加网站 https://coinvado.net/ 并完成验证 → 数据提交 / URL提交 粘贴以下链接
+# sitemap 地址（资源平台 sitemap 提交填这个）：
+https://coinvado.net/sitemap.xml
+
+# 首页与站点地图页
+https://coinvado.net/
+https://coinvado.net/sitemap/
+https://coinvado.net/categories/%E6%AC%A7%E6%98%93okx/
+
+# 欧易 OKX 全部文章（7 篇）
+https://coinvado.net/ouyi-okx-register-guide/
+https://coinvado.net/okx-download-install-guide/
+https://coinvado.net/ouyi-app-download-guide/
+https://coinvado.net/ouyi-app-download-install-failed-fix/
+https://coinvado.net/okx-desktop-download-guide/
+https://coinvado.net/okx-kyc-verification-failed-guide/
+https://coinvado.net/okx-how-to-buy-guide/

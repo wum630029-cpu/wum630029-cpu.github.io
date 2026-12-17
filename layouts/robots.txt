@@ -1,4 +1,18 @@
+# 允许所有爬虫，包括 AI 训练爬虫
 User-agent: *
+Allow: /
+
+# 搜狗搜索爬虫（Sogou Spider）显式放行：首页、文章、工具、栏目页均可抓取
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: Sogou inst spider
+Allow: /
+
+User-agent: Sogou Pic Spider
+Allow: /
+
+User-agent: Sogou Orion Spider
 Allow: /
 
 Sitemap: https://coinvado.net/sitemap.xml

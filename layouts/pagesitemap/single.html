@@ -1,0 +1,56 @@
+{{ define "main" }}
+<article class="container">
+  <h1>{{ .Title }}</h1>
+  <p style="color: var(--muted);">本站全部文章与页面索引，按栏目分组，方便读者与搜索引擎爬虫一次看全。更新于 {{ now.Format "2006-01-02" }}。</p>
+
+  {{ $posts := where site.RegularPages "Type" "posts" }}
+  {{ $tools := where site.RegularPages "Section" "tools" }}
+
+  {{ range hugo.Data.hubs }}
+    {{ $hub := . }}
+    {{ $hubArticles := where $posts "Params.categories" "intersect" (slice $hub.name) }}
+    {{ if $hubArticles }}
+    <section style="margin: 28px 0;">
+      <h2>{{ $hub.name }}（{{ len $hubArticles }} 篇）</h2>
+      <ul>
+        {{ range $hubArticles.ByDate.Reverse }}
+        <li style="margin: 6px 0;"><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{ end }}
+      </ul>
+      <p><a href="{{ printf "/categories/%s/" ($hub.name | urlize) }}">查看「{{ $hub.name }}」栏目页 →</a></p>
+    </section>
+    {{ end }}
+  {{ end }}
+
+  {{ $other := slice }}
+  {{ range $posts }}
+    {{ $cats := .Params.categories | default slice }}
+    {{ $inHub := false }}
+    {{ range hugo.Data.hubs }}
+      {{ if in $cats .name }}{{ $inHub = true }}{{ end }}
+    {{ end }}
+    {{ if not $inHub }}{{ $other = $other | append . }}{{ end }}
+  {{ end }}
+  {{ if $other }}
+  <section style="margin: 28px 0;">
+    <h2>其他文章（{{ len $other }} 篇）</h2>
+    <ul>
+      {{ range (sort $other "Title") }}
+      <li style="margin: 6px 0;"><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
+  {{ if $tools }}
+  <section style="margin: 28px 0;">
+    <h2>在线工具（{{ len $tools }} 个）</h2>
+    <ul>
+      {{ range $tools.ByWeight }}
+      <li style="margin: 6px 0;"><a href="{{ .RelPermalink }}">{{ with .Params.name }}{{ . }}{{ else }}{{ .Title }}{{ end }}</a></li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+</article>
+{{ end }}
